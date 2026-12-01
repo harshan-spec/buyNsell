@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Move listing access — buyNsell</title>
+  <link rel="stylesheet" href="/info.css">
+  <script src="/transfer-listings.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Move your listing access</h1>
+    <p>Listing access is saved in the browser where you posted. These steps move it to the new buyNsell address.</p>
+    <section id="export" hidden>
+      <p>Download your keys in the same browser profile you used to post on the old site. Then open the new site and import the file.</p>
+      <button id="download" type="button">Download listing keys</button>
+      <p><a href="https://buynsell-34fz.netlify.app/transfer-listings.html">Continue to the new site</a></p>
+    </section>
+    <section id="import" hidden>
+      <ol>
+        <li><a href="https://buynsell-six.vercel.app/transfer-listings.html">Download your listing keys from the old site</a>.</li>
+        <li>Choose the downloaded file below. Existing access on this site will be kept.</li>
+      </ol>
+      <label>Listing keys file <input id="keys-file" type="file" accept=".json,application/json"></label>
+      <p><a href="/">Return to buyNsell</a> and open My listings.</p>
+    </section>
+    <p>Keep the file private. Anyone with the keys can manage those listings.</p>
+    <p id="status" role="status"></p>
+  </main>
+</body>
+</html>
